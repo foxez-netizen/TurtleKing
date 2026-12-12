@@ -1,13 +1,13 @@
 {
   "source": "http://www.estrazionilottooggi.it/superenalotto/Archivio-superenalotto-<year>/(offset)/<n> (third-party SuperEnalotto draw archive)",
   "asOf": "draws 2006-2026 (SuperEnalotto itself launched in Dec 1997, but this archive mirror only has data from 2006 onward; years 1997-2005 returned no rows and were skipped)",
-  "totalDraws": 3294,
-  "latestId": "2026-12-10",
-  "latestDate": "2026-12-10",
+  "totalDraws": 3295,
+  "latestId": "2026-12-11",
+  "latestDate": "2026-12-11",
   "main": {
     "1": 228,
     "2": 209,
-    "3": 201,
+    "3": 202,
     "4": 205,
     "5": 200,
     "6": 250,
@@ -32,7 +32,7 @@
     "25": 233,
     "26": 203,
     "27": 193,
-    "28": 229,
+    "28": 230,
     "29": 207,
     "30": 220,
     "31": 220,
@@ -41,9 +41,9 @@
     "34": 216,
     "35": 210,
     "36": 184,
-    "37": 210,
+    "37": 211,
     "38": 232,
-    "39": 241,
+    "39": 242,
     "40": 223,
     "41": 233,
     "42": 217,
@@ -71,7 +71,7 @@
     "64": 207,
     "65": 230,
     "66": 233,
-    "67": 214,
+    "67": 215,
     "68": 241,
     "69": 222,
     "70": 187,
@@ -94,6 +94,6 @@
     "87": 215,
     "88": 206,
     "89": 213,
-    "90": 227
+    "90": 228
   }
 }
